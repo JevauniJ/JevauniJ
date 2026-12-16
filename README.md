@@ -9,3 +9,5 @@ Most of what I do is removing manual work: browser extensions that talk to carri
 **Learning now** — version control done properly, Google Cloud Professional Data Engineer, analytics engineering with dbt and warehousing
 
 **Background** — U.S. Army, NCO in flight operations. Cybersecurity certificate from ICOHS College. Computer science coursework at Mt. San Jacinto College.
+
+**Find me** — [LinkedIn](https://www.linkedin.com/in/jevauni-jones-675930257)
